@@ -7,9 +7,9 @@
 
 - 🔭 I’m currently working at RD Station
 
-- 🌱 I’m currently working with **DBT, SQL, Nifi, Airflow**
+- 🌱 I’m currently working with **DBT, SQL, Nifi, Airflow, Agentic Workflow**
 
-- 💬 Ask me about **SQL, Data modeling, Microsoft Azure Cloud**
+- 💬 Ask me about **SQL, Data modeling, Microsoft Azure Cloud, Google Cloud Plataform - GCP, dbt and AI Agents**
 
 - 📫 How to reach me:  <a href="mailto:vinipeters1@gmail.com" alt="Gmail">
 <img align="absmiddle" src="https://img.shields.io/badge/-Gmail-FF0000?style=flat-square&labelColor=FF0000&logo=gmail&logoColor=white"></a>
